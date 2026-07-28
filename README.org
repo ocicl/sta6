@@ -4,6 +4,6 @@ tiny static site generator that turns `pages/*.lisp` into `build/*.html`, with d
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/fwttnnn/sta6.git                   |
-| commit  | 05ef18a                                                    |
+| commit  | 7d85661                                                    |
 | systems | docs dynamic-routes hello-world sta6                      |
 |---------+------------------------------------------------------------|
